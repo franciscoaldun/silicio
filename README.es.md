@@ -6,7 +6,7 @@ hola, soy francisco, de chile. silicio es un simulador de circuitos que estoy ha
 
 [![cóndor, una computadora de 8 bits hecha de 6.609 transistores](capturas/condor.jpg)](https://github.com/franciscoaldun/silicio/releases/download/v1.0.1/Silicio-video-condor.mp4)
 
-[ver el video (64 s)](https://github.com/franciscoaldun/silicio/releases/download/v1.0.1/Silicio-video-condor.mp4) · [probar gratis](https://github.com/franciscoaldun/silicio/releases/download/v1.0.1/Silicio-1.0.1-prueba.zip) · [versión completa en la microsoft store](https://apps.microsoft.com/detail/9PFK8C3LC5NB)
+[ver el video (64 s)](https://github.com/franciscoaldun/silicio/releases/download/v1.0.1/Silicio-video-condor.mp4) · [versión gratis](https://github.com/franciscoaldun/silicio/releases/download/v1.1.0/Silicio-1.1.0-gratis-portable.zip) · [silicio premium](#premium)
 
 ## que hace
 
@@ -28,11 +28,26 @@ tambien hay un pequeño laboratorio para medir todo: osciloscopio de 4 canales c
 
 cada chip trae su hoja de datos adentro del programa, sin internet, y puedes escribir verilog y ver como se convierte en compuertas y transistores.
 
+la versión 1.1 es para hacer cosas de verdad. el editor de placas ahora hace lo que hacen los programas de pago: piezas por las dos caras, zonas de cobre, vías ciegas y enterradas, lágrimas, clases de red con voltaje y corriente, revisión de reglas mientras mueves las piezas, paneles, dedos dorados, vista 3d y los archivos para pedir la placa a jlcpcb. esta es una placa del esp32-p4, de 6 capas, ruteada desde cero adentro de silicio:
+
+![placa del esp32-p4 en 3d](capturas/placa-3d.jpg)
+
+![el editor de placas con la placa del esp32-p4](capturas/placa-editor.jpg)
+
+tambien puedes pegar un chip sin cápsula en la placa con hilos de oro, mandar tu chip al espacio y ver cada cuanto lo botaría la radiación, y usar las mismas herramientas libres que usan las fundiciones (icarus, verilator, gtkwave, ngspice, klayout, freerouting y librelane). y está picaflor, un computador de 4 bits hecho con 386 transistores sueltos, sin ningún chip. aprietas PASO y suma 1, 3, 6, 10.
+
+![picaflor, un computador hecho con 386 transistores](capturas/picaflor.jpg)
+
 ## pruébalo
 
-baja [Silicio-1.0.1-prueba.zip](https://github.com/franciscoaldun/silicio/releases/download/v1.0.1/Silicio-1.0.1-prueba.zip), descomprímelo y abre `silicio.exe`. la prueba trae todo, solo que no guarda ni exporta, asi que cuando la cierras tu circuito se pierde. windows 10/11 de 64 bits, cualquier procesador (celeron tambien), sin internet, en español e inglés. lo más probable es que windows diga "windows protegió su pc" porque el programa es nuevo: "más información" → "ejecutar de todas formas".
+baja [Silicio-1.1.0-gratis-portable.zip](https://github.com/franciscoaldun/silicio/releases/download/v1.1.0/Silicio-1.1.0-gratis-portable.zip), descomprímelo y abre `silicio.exe`. la versión gratis trae todo, solo que no guarda ni exporta, asi que cuando la cierras tu circuito se pierde. windows 10/11 de 64 bits, cualquier procesador (celeron tambien), sin internet, en español e inglés. lo más probable es que windows diga "windows protegió su pc" porque el programa es nuevo: "más información" → "ejecutar de todas formas".
 
-si te gusta, la versión completa está en la [microsoft store](https://apps.microsoft.com/detail/9PFK8C3LC5NB). eso es lo que me deja seguir trabajando en esto.
+## premium
+
+silicio premium es el mismo programa, pero guarda y exporta: tus proyectos, las placas de kicad, los gerber, los archivos para la fábrica y tus chips para la fundición. comprarlo es lo que me deja seguir trabajando en esto a tiempo completo.
+
+- [microsoft store](https://apps.microsoft.com/detail/9PFK8C3LC5NB): silicio premium se instala desde la store y se actualiza solo. si ya compraste silicio ahí, ya lo tienes.
+- itch.io (pronto): pagas, te llega una clave al tiro, la pegas en silicio (ayuda → activar licencia) y la versión gratis que ya tienes pasa a ser premium.
 
 ## colegios
 
@@ -41,7 +56,7 @@ si haces clases de electrónica, sistemas digitales o arquitectura de computador
 ## otras cosas
 
 - no es código abierto, todos los derechos reservados ([licencia](LICENCIA.md)). lo que armes con silicio es tuyo.
-- no recopila ningún dato ([privacidad](PRIVACIDAD.md)).
+- no recopila ningún dato y solo se conecta a internet si tú se lo pides ([privacidad](PRIVACIDAD.md)).
 - lo de terceros está en [TERCEROS.md](TERCEROS.md) y los cambios de cada versión en [CAMBIOS.md](CAMBIOS.md).
 - constancia con fecha de cada versión en zenodo: [1.0.1](https://doi.org/10.5281/zenodo.24134452) y [0.6.1](https://doi.org/10.5281/zenodo.23460025). las huellas sha-256 de cada archivo están en las [versiones](https://github.com/franciscoaldun/silicio/releases).
 

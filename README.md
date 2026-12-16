@@ -6,7 +6,7 @@ hi, i'm francisco, from chile. silicio is a circuit simulator i've been building
 
 [![condor, an 8-bit computer made of 6,609 transistors](capturas/condor.jpg)](https://github.com/franciscoaldun/silicio/releases/download/v1.0.1/Silicio-video-condor.mp4)
 
-[watch the video (64 s)](https://github.com/franciscoaldun/silicio/releases/download/v1.0.1/Silicio-video-condor.mp4) · [free trial](https://github.com/franciscoaldun/silicio/releases/download/v1.0.1/Silicio-1.0.1-prueba.zip) · [full version on the microsoft store](https://apps.microsoft.com/detail/9PFK8C3LC5NB)
+[watch the video (64 s)](https://github.com/franciscoaldun/silicio/releases/download/v1.0.1/Silicio-video-condor.mp4) · [free version](https://github.com/franciscoaldun/silicio/releases/download/v1.1.0/Silicio-1.1.0-gratis-portable.zip) · [silicio premium](#premium)
 
 ## what it does
 
@@ -28,11 +28,26 @@ there's also a small lab to measure everything: oscilloscope (4 channels, fft), 
 
 every chip has its datasheet inside the program, no internet needed, and you can write verilog and watch it turn into gates and transistors.
 
+version 1.1 is mostly about making real things. the pcb editor now does what the paid programs do: parts on both sides, copper zones, blind and buried vias, teardrops, net classes with voltage and current, live rule checks, panels, gold fingers, a 3d view and the files to order the board at jlcpcb. this one is an esp32-p4 board, 6 layers, routed from scratch inside silicio:
+
+![esp32-p4 board in 3d](capturas/placa-3d.jpg)
+
+![the pcb editor with the esp32-p4 board](capturas/placa-editor.jpg)
+
+you can also put a bare chip on the board with gold wires, send your chip to space and see how often radiation would break it, and use the same free tools the foundries use (icarus, verilator, gtkwave, ngspice, klayout, freerouting and librelane). and there's picaflor, a 4-bit computer made of 386 loose transistors, no chips at all. press STEP and it adds 1, 3, 6, 10.
+
+![picaflor, a computer made of 386 transistors](capturas/picaflor.jpg)
+
 ## try it
 
-download [Silicio-1.0.1-prueba.zip](https://github.com/franciscoaldun/silicio/releases/download/v1.0.1/Silicio-1.0.1-prueba.zip), unzip it and open `silicio.exe`. the trial has everything, it just can't save or export, so when you close it your circuit is gone. windows 10/11 64-bit, any cpu (celeron too), works offline, english and spanish. windows will probably say "windows protected your pc" because the program is new: "more info" → "run anyway".
+download [Silicio-1.1.0-gratis-portable.zip](https://github.com/franciscoaldun/silicio/releases/download/v1.1.0/Silicio-1.1.0-gratis-portable.zip), unzip it and open `silicio.exe`. the free version has everything, it just can't save or export, so when you close it your circuit is gone. windows 10/11 64-bit, any cpu (celeron too), works offline, english and spanish. windows will probably say "windows protected your pc" because the program is new: "more info" → "run anyway".
 
-if you like it, the full version is on the [microsoft store](https://apps.microsoft.com/detail/9PFK8C3LC5NB). that's what lets me keep working on this.
+## premium
+
+silicio premium is the same program, but it saves and exports: your projects, kicad boards, gerbers, the files for the factory and your chips for the foundry. buying it is what lets me keep working on this full time.
+
+- [microsoft store](https://apps.microsoft.com/detail/9PFK8C3LC5NB): silicio premium installs from the store and updates itself. if you bought silicio there before, you already have it.
+- itch.io (soon): you pay, you get a key right away, you paste it in silicio (help → activate license) and the free version you already have becomes premium.
 
 ## schools
 
@@ -41,7 +56,7 @@ if you teach electronics, digital systems or computer architecture and want it f
 ## other stuff
 
 - it's not open source, all rights reserved ([license](LICENCIA.md), in spanish). what you build with it is yours.
-- it doesn't collect any data ([privacy](PRIVACIDAD.md)).
+- it doesn't collect any data, and it only goes online if you ask it to ([privacy](PRIVACIDAD.md)).
 - third party stuff in [TERCEROS.md](TERCEROS.md), changes in [CAMBIOS.md](CAMBIOS.md) (spanish for now).
 - dated record of each version on zenodo: [1.0.1](https://doi.org/10.5281/zenodo.24134452) and [0.6.1](https://doi.org/10.5281/zenodo.23460025). the sha-256 of every file is in the [releases](https://github.com/franciscoaldun/silicio/releases).
 

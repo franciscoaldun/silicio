@@ -1,5 +1,15 @@
 # Cambios
 
+## 1.1.0 — 16-12-2026 (Silicio Premium en la Microsoft Store y Silicio gratis)
+- La versión de la Microsoft Store pasa a llamarse Silicio Premium. Quienes ya la compraron la reciben sin pagar de nuevo.
+- Silicio gratis: todo funciona, pero no guarda ni exporta. Se pasa a Premium con una clave (Ayuda › Activar licencia).
+- Placas profesionales: piezas por las dos caras, zonas de cobre y zonas prohibidas, vías ciegas, enterradas y microvías, lágrimas, clases de red con voltaje y corriente (IPC-2221), revisión de reglas mientras mueves piezas, cerco de vías para radiofrecuencia, fiduciales, paneles, STEP para la caja, contorno desde un DXF, logos y códigos QR en la serigrafía, dedos dorados y medios agujeros.
+- Biblioteca de 15.468 huellas de KiCad y vías dentro del pad con las medidas de JLCPCB.
+- Chip sin cápsula pegado en la placa con hilos de oro, simulado con sus transistores.
+- Espacio y radiación: tu chip en órbita, golpes de partículas en vivo y cuántas fallas tendría, con triple redundancia.
+- Herramientas profesionales libres dentro de Silicio: Icarus Verilog, Verilator, GTKWave, ngspice, KLayout, Freerouting y el flujo LibreLane.
+- Transistores sueltos que funcionan de verdad: una compuerta NAND de 4 transistores (ejemplo 41) y Picaflor, un computador de 4 bits con 386 transistores (ejemplo 42).
+
 ## 1.0.1 — 10-11-2026 (en la Microsoft Store)
 - Los programas del Arduino Uno y del ESP32-C3 se escriben y se compilan dentro de Silicio: aprietas F9 y corren.
 - Compuertas lógicas en el esquemático, tutorial de bienvenida y vista de plano del montaje.
