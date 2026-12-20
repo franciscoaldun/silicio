@@ -1,5 +1,19 @@
 # Cambios
 
+## 1.2.0 — 20-12-2026 (más rápido en cualquier computador, placas ordenadas y más seguro)
+- Las fotos realistas de las piezas de los ejemplos vienen hechas: al abrir un ejemplo ya no se ocupa todo el procesador.
+- Lo pesado (fotos de piezas, vista 3D) usa como mucho la mitad de los núcleos, en el modo ahorro de Windows: el computador
+  sigue suave aunque tenga 2 o 4 núcleos.
+- Con la ventana quieta Silicio deja de redibujar (casi no usa el procesador) y en pantallas de 120/144 Hz se queda en 60
+  cuadros por segundo.
+- Circuitos gigantes como Picaflor se dibujan el doble de rápido.
+- Placas: las filas de LEDs, resistencias y botones de la protoboard quedan en fila en la placa, las piezas iguales miran
+  igual, 4 tornillos o ninguno, el nombre de la placa ya no se corta, y armar los archivos para la fábrica es 2,6 veces
+  más rápido.
+- Silicio gratis ya no trae el código que guarda ni exporta: Premium es otra descarga (Microsoft Store; itch.io pronto).
+- Un proyecto trucado que te manden no puede escribir archivos fuera de su carpeta, y el programa trae las protecciones de
+  Windows contra ataques de memoria y DLL falsas (Control Flow Guard, CET).
+
 ## 1.1.0 — 16-12-2026 (Silicio Premium en la Microsoft Store y Silicio gratis)
 - La versión de la Microsoft Store pasa a llamarse Silicio Premium. Quienes ya la compraron la reciben sin pagar de nuevo.
 - Silicio gratis: todo funciona, pero no guarda ni exporta. Se pasa a Premium con una clave (Ayuda › Activar licencia).

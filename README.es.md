@@ -6,7 +6,7 @@ hola, soy francisco, de chile. silicio es un simulador de circuitos que estoy ha
 
 [![cóndor, una computadora de 8 bits hecha de 6.609 transistores](capturas/condor.jpg)](https://github.com/franciscoaldun/silicio/releases/download/v1.0.1/Silicio-video-condor.mp4)
 
-[ver el video (64 s)](https://github.com/franciscoaldun/silicio/releases/download/v1.0.1/Silicio-video-condor.mp4) · [versión gratis](https://github.com/franciscoaldun/silicio/releases/download/v1.1.0/Silicio-1.1.0-gratis-portable.zip) · [silicio premium](#premium)
+[ver el video (64 s)](https://github.com/franciscoaldun/silicio/releases/download/v1.0.1/Silicio-video-condor.mp4) · [versión gratis](https://github.com/franciscoaldun/silicio/releases/download/v1.2.0/Silicio-1.2.0-gratis-portable.zip) · [silicio premium](#premium)
 
 ## que hace
 
@@ -38,16 +38,22 @@ tambien puedes pegar un chip sin cápsula en la placa con hilos de oro, mandar t
 
 ![picaflor, un computador hecho con 386 transistores](capturas/picaflor.jpg)
 
+la versión 1.2 es para que ande rápido en cualquier computador. las fotos realistas de las piezas antes ocupaban todos los núcleos de tu procesador un rato cada vez que abrías una protoboard; ahora los ejemplos ya las traen hechas, y lo pesado usa como mucho la mitad de los núcleos en el modo ahorro de windows. cuando nada se mueve silicio deja de redibujar, así que con la ventana quieta casi no usa el procesador y la batería del notebook dura más. las placas también se ven como si las hubiera diseñado una persona: los leds y resistencias que están en fila en tu protoboard quedan en fila en la placa, las piezas iguales miran para el mismo lado, 4 tornillos o ninguno, y armar los archivos para la fábrica es 2,6 veces más rápido.
+
+![secuenciador de 10 leds con un 555 y un 74HC4017, ubicado por silicio](capturas/placa-leds.jpg)
+
 ## pruébalo
 
-baja [Silicio-1.1.0-gratis-portable.zip](https://github.com/franciscoaldun/silicio/releases/download/v1.1.0/Silicio-1.1.0-gratis-portable.zip), descomprímelo y abre `silicio.exe`. la versión gratis trae todo, solo que no guarda ni exporta, asi que cuando la cierras tu circuito se pierde. windows 10/11 de 64 bits, cualquier procesador (celeron tambien), sin internet, en español e inglés. lo más probable es que windows diga "windows protegió su pc" porque el programa es nuevo: "más información" → "ejecutar de todas formas".
+baja [Silicio-1.2.0-gratis-portable.zip](https://github.com/franciscoaldun/silicio/releases/download/v1.2.0/Silicio-1.2.0-gratis-portable.zip), descomprímelo y abre `silicio.exe`. la versión gratis trae todo, solo que no guarda ni exporta, asi que cuando la cierras tu circuito se pierde. windows 10/11 de 64 bits, cualquier procesador (celeron tambien), sin internet, en español e inglés. lo más probable es que windows diga "windows protegió su pc" porque el programa es nuevo: "más información" → "ejecutar de todas formas".
 
 ## premium
 
 silicio premium es el mismo programa, pero guarda y exporta: tus proyectos, las placas de kicad, los gerber, los archivos para la fábrica y tus chips para la fundición. comprarlo es lo que me deja seguir trabajando en esto a tiempo completo.
 
 - [microsoft store](https://apps.microsoft.com/detail/9PFK8C3LC5NB): silicio premium se instala desde la store y se actualiza solo. si ya compraste silicio ahí, ya lo tienes.
-- itch.io (pronto): pagas, te llega una clave al tiro, la pegas en silicio (ayuda → activar licencia) y la versión gratis que ya tienes pasa a ser premium.
+- itch.io (pronto): pagas y bajas silicio premium con tu clave.
+
+premium es otra descarga: la versión gratis ni siquiera trae el código que guarda, así que no tiene nada que desbloquear. tus ajustes siguen igual cuando te cambias.
 
 ## colegios
 
