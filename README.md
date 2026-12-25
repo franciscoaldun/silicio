@@ -52,6 +52,10 @@ it's fast on any computer, laptops without a graphics card too. boards look like
 
 ![a 10 led sequencer with a 555 and a 74HC4017, laid out by silicio](capturas/placa-leds.jpg)
 
+## examples
+
+it comes with 46 projects that open already running: from an led with a button to an 8-bit computer and a clock that sets itself from the satellites. what each one does, its parts and its code are in [EXAMPLES.md](EXAMPLES.md), and with bigger pictures on [silicio.app](https://silicio.app/en/examples).
+
 ## try it
 
 download [Silicio-2.0.0-instalar.exe](https://github.com/franciscoaldun/silicio/releases/download/v2.0.0/Silicio-2.0.0-instalar.exe) (77 mb), or the [portable zip](https://github.com/franciscoaldun/silicio/releases/download/v2.0.0/Silicio-2.0.0-gratis-portable.zip) if you don't want to install anything. the free version has everything, it just can't save, export or make the factory files. windows 10/11 64-bit, any cpu (celeron too), english and spanish. it works offline, except for the ai. windows will probably say "windows protected your pc" because the program is new: "more info" → "run anyway".

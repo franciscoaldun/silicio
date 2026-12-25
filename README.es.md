@@ -52,6 +52,10 @@ anda rápido en cualquier computador, también en notebooks sin tarjeta gráfica
 
 ![secuenciador de 10 leds con un 555 y un 74HC4017, ubicado por silicio](capturas/placa-leds.jpg)
 
+## ejemplos
+
+trae 46 proyectos que se abren andando: desde un led con un botón hasta un computador de 8 bits y un reloj que se pone en hora con los satélites. qué hace cada uno, sus piezas y su código están en [EJEMPLOS.md](EJEMPLOS.md), y con fotos más grandes en [silicio.app](https://silicio.app/ejemplos).
+
 ## pruébalo
 
 baja [Silicio-2.0.0-instalar.exe](https://github.com/franciscoaldun/silicio/releases/download/v2.0.0/Silicio-2.0.0-instalar.exe) (77 mb), o el [zip portable](https://github.com/franciscoaldun/silicio/releases/download/v2.0.0/Silicio-2.0.0-gratis-portable.zip) si no quieres instalar nada. la versión gratis trae todo, solo que no guarda, no exporta y no arma los archivos para la fábrica. windows 10/11 de 64 bits, cualquier procesador (celeron tambien), en español e inglés. funciona sin internet, salvo la ia. lo más probable es que windows diga "windows protegió su pc" porque el programa es nuevo: "más información" → "ejecutar de todas formas".
