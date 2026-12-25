@@ -9,31 +9,32 @@ tratados internacionales de derecho de autor. Al instalarlo o usarlo aceptas est
 aceptas, no lo instales ni lo uses.
 
 1. QUÉ CUBRE
-   "Silicio" es el programa (silicio.exe y silicio-cli.exe), sus bibliotecas de circuitos, ejemplos,
+   "Silicio" es el programa (silicio.exe, silicio-cli.exe y silicio-agente.exe), sus bibliotecas de circuitos, ejemplos,
    textos, íconos e imágenes, y sus versiones futuras salvo que traigan otra licencia. "El titular" es
    Francisco Javier Aldunate Rodríguez.
 
 2. LO QUE PUEDES HACER
-   a) Si obtuviste Silicio de una fuente autorizada por el titular (su repositorio oficial, su página en
-      itch.io, Microsoft Store u otra que él indique), gratis o pagando su precio, puedes instalarlo y
+   a) Si obtuviste Silicio de una fuente autorizada por el titular (silicio.app, su repositorio oficial, su página
+      en itch.io, Microsoft Store u otra que él indique), gratis o pagando su precio, puedes instalarlo y
       usarlo en tus computadores para uso personal: aprender, estudiar, enseñar a título personal,
       experimentar y hacer tus propios proyectos.
-   b) Los estudiantes pueden usar su copia personal en sus estudios, también en clases, tareas y
+   b) Si compraste Silicio Premium, puedes usarlo también en tu propio trabajo pagado como persona (por
+      ejemplo, si trabajas por tu cuenta), en hasta tres computadores tuyos.
+   c) Los estudiantes pueden usar su copia personal en sus estudios, también en clases, tareas y
       trabajos de título.
-   c) Lo que tú creas con Silicio es tuyo: tus proyectos (.silicio), circuitos y programas. Puedes
+   d) Lo que tú creas con Silicio es tuyo: tus proyectos (.silicio), circuitos, placas, chips y programas. Puedes
       compartirlos, publicarlos y venderlos, y puedes mostrar capturas y videos de Silicio en clases,
       cursos, videos y publicaciones, citando "Hecho con Silicio".
-   d) Puedes hacer una copia de respaldo para ti y compartir el enlace oficial de descarga.
+   e) Puedes hacer una copia de respaldo para ti y compartir el enlace oficial de descarga.
 
 3. INSTITUCIONES Y EMPRESAS
    Los colegios, liceos, institutos, universidades, centros de formación, organismos públicos y empresas
-   necesitan una licencia institucional escrita del titular para instalar Silicio en sus computadores,
-   usarlo en sus cursos o capacitaciones, o usarlo en trabajos con fines comerciales. Escribe a
+   necesitan una licencia por cada computador o una licencia institucional del titular. Escribe a
    contacto@franciscoaldunate.cl.
 
 4. LO QUE NO PUEDES HACER
-   a) Distribuir, vender, arrendar, prestar o sublicenciar Silicio, ni publicarlo en otros sitios o
-      tiendas.
+   a) Distribuir, vender, arrendar, prestar o sublicenciar Silicio ni sus claves de licencia, ni publicarlo
+      en otros sitios o tiendas.
    b) Modificarlo, descompilarlo, desensamblarlo o aplicarle ingeniería inversa, salvo en lo que la ley
       lo permita expresamente.
    c) Quitar o cambiar los avisos de autoría, de copyright o de esta licencia.
@@ -60,13 +61,4 @@ aceptas, no lo instales ni lo uses.
 9. LEY APLICABLE
    Esta licencia se rige por las leyes de la República de Chile.
 
---------------------------------------------------------------------------------------------------------
-ENGLISH SUMMARY (the Spanish text above prevails)
-Silicio (c) 2026 Francisco Javier Aldunate Rodríguez. All rights reserved. You may install and use the
-copy you obtained from an authorized source (the official repository, itch.io, Microsoft Store or
-another source named by the author) for personal use: learning, studying, teaching on your own and
-building your own projects. Students may use it in their courses. What you create with Silicio is yours.
-Schools, universities, training centers, public bodies and companies need a written institutional
-license (contacto@franciscoaldunate.cl). You may not redistribute, sell, rent, modify, decompile or
-reverse engineer Silicio, except as expressly permitted by law. Provided "as is", without warranty.
-Governed by the laws of Chile. Third-party components keep their own licenses (see TERCEROS.txt).
+The English text of this license is in LICENSE.txt (the Spanish text prevails).

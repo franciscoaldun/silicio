@@ -1,5 +1,46 @@
 # Cambios
 
+## 2.0.0 — 24-12-2026 (de una idea al aparato encendido)
+- Cuentas tu idea con palabras y la IA la lleva hasta el final: chip, dado, placa, armada y funcionando. Pregunta con botones lo
+  que solo tú puedes decidir, y se ve en vivo lo que va haciendo, hasta el código del chip mientras lo escribe.
+- Funciona con la IA que tengas: Claude, ChatGPT, Gemini o los modelos gratuitos de NVIDIA. Si uno deja de estar disponible, sigue
+  con otro. Se ve cuánto lleva pensado, y lo que escribe a su manera se entiende igual.
+- Minimízalo y sigue con lo tuyo: la IA termina igual, el invento se guarda solo, y el icono de la barra de tareas muestra cuánto
+  lleva y te llama cuando terminó. Si se corta internet, espera y sigue.
+- Una pantalla nueva y simple: seis etapas arriba, tu invento al centro y la conversación al lado. El Silicio de siempre, con
+  todos sus paneles, está a un clic.
+- Tu chip propio en la placa: el dado pegado con hilos de oro, simulado con cada uno de sus transistores.
+- La placa en 3D con luz de verdad: se gira, se aprietan sus botones y se encienden sus luces.
+- Al abrir Silicio, cuatro inventos terminados con su foto: un clic y los ves andando, con cada transistor trabajando. El más grande
+  es Kronos, un reloj en hora con los satélites y un chip propio de 15.096 transistores (ejemplo 47).
+- Editor de placas nuevo: se toca y se cambia cualquier pista, pieza, zona, texto o el borde, sin rehacer lo demás. Lo que se ve
+  ahí es, pista por pista, lo que va en los archivos para la fábrica.
+- Por dentro usa las herramientas libres que usan los ingenieros: Yosys, Freerouting, ngspice y KiCad. Se bajan solas la primera
+  vez. Antes de fabricar, tres programas distintos revisan el diseño.
+- Avisa lo que miraría alguien que sabe: un reloj que no se mueve, una luz sin su resistencia, una pata suelta, un botón que nadie
+  ha probado, o qué segmento sobra cuando un número sale mal. Y antes de fabricar, lo que aquí funciona y de verdad no: 5 V en una
+  pata de 3,3 V, que la queman, o una señal de 3,3 V que un chip de 5 V no alcanza a leer.
+- Lo que compras entra en la placa: los hoyos de cada pieza van a su medida de fábrica, y la lista de compras dice qué pedir en la
+  tienda («Módulo GT-U7», «TO-92 en orden E-B-C», «tiene que decir HCT»).
+- Cambiar algo en un invento que ya tiene su placa no la rehace: lo nuevo se ubica al lado de lo que le toca y se une en segundos.
+- Interruptores de encendido, diodos y reguladores en la alimentación de un chip; cada salida de un chip con su amplificador.
+- Piezas nuevas: GPS, entrada USB-C, los 74HCT125 y 74HCT244 (pasan señales de 3,3 a 5 V), y más de noventa hojas de datos a mano.
+- El motor de transistores es casi tres veces más rápido, y el dado de un chip grande se dibuja en un segundo.
+- Silicio gratis hace el recorrido entero, de la idea a la placa armada y funcionando. Silicio Premium además guarda y exporta.
+- Se compra y se activa sin salir del programa: pegas tu clave y Silicio baja Premium, se cierra un momento y vuelve abierto con todo.
+- Apaga la luz de la pieza y mira tu invento alumbrar la mesa, con la luz de cada LED y cada número. La gráfica del computador limpia la
+  imagen en un instante, y la vista 3D es de dos a seis veces más rápida.
+- Cápsula de cerámica con ventana de vidrio para tu chip: se suelda como cualquier pieza y se ven el silicio y sus hilos de oro.
+- Controles para lo que rodea al invento: la temperatura, la distancia, y taparle los satélites a un GPS.
+- El mismo chip sale igual en cualquier computador, sea rápido o lento.
+- Arreglos: compilar Verilog con espacios, tildes o eñes en el nombre del usuario o de la carpeta; la caída al apretar «Probar (Icarus)» o
+  «Abrir en otra pestaña»; los módulos detrás de un interruptor, que a veces se quedaban sin alimentación; y las señales rápidas que
+  pasan por un comparador o un amplificador, que perdían la mitad de sus pulsos.
+- Si cierras Silicio desde la barra de tareas mientras escribes en otra parte, la
+  barra espaciadora ya no contesta sola la pregunta de cierre ni la de guardar.
+- El ESP32-C3 SuperMini se dibujaba en espejo (la fila de 5V, abajo) y en una placa no habría calzado. Las piezas nuevas ya son como la de
+  verdad; tus proyectos de antes conservan su dibujo y sus cables, y al llevarlos a una placa quedan bien.
+
 ## 1.2.0 — 20-12-2026 (más rápido en cualquier computador, placas ordenadas y más seguro)
 - Las fotos realistas de las piezas de los ejemplos vienen hechas: al abrir un ejemplo ya no se ocupa todo el procesador.
 - Lo pesado (fotos de piezas, vista 3D) usa como mucho la mitad de los núcleos, en el modo ahorro de Windows: el computador
