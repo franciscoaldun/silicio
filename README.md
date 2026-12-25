@@ -74,7 +74,7 @@ if you teach electronics, digital systems or computer architecture and want it f
 - it's not open source, all rights reserved ([license](LICENCIA.md), in spanish). what you build with it is yours.
 - it doesn't collect your data. what goes online and why is in [privacy](PRIVACIDAD.md).
 - third party stuff in [TERCEROS.md](TERCEROS.md), changes in [CAMBIOS.md](CAMBIOS.md) (spanish for now).
-- dated records on zenodo: [1.0.1](https://doi.org/10.5281/zenodo.24134452) and [0.6.1](https://doi.org/10.5281/zenodo.23460025). the sha-256 of every file is in the [releases](https://github.com/franciscoaldun/silicio/releases).
+- dated records on zenodo: [2.0](https://doi.org/10.5281/zenodo.25618098), [1.0.1](https://doi.org/10.5281/zenodo.24134452) and [0.6.1](https://doi.org/10.5281/zenodo.23460025). the sha-256 of every file is in the [releases](https://github.com/franciscoaldun/silicio/releases).
 
 bugs, ideas, anything: open an issue or write me, i read everything.
 

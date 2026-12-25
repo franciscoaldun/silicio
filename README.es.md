@@ -74,7 +74,7 @@ si haces clases de electrónica, sistemas digitales o arquitectura de computador
 - no es código abierto, todos los derechos reservados ([licencia](LICENCIA.md)). lo que armes con silicio es tuyo.
 - no junta tus datos. qué pasa por internet y por qué está en [privacidad](PRIVACIDAD.md).
 - lo de terceros está en [TERCEROS.md](TERCEROS.md) y los cambios de cada versión en [CAMBIOS.md](CAMBIOS.md).
-- constancia con fecha en zenodo: [1.0.1](https://doi.org/10.5281/zenodo.24134452) y [0.6.1](https://doi.org/10.5281/zenodo.23460025). las huellas sha-256 de cada archivo están en las [versiones](https://github.com/franciscoaldun/silicio/releases).
+- constancia con fecha en zenodo: [2.0](https://doi.org/10.5281/zenodo.25618098), [1.0.1](https://doi.org/10.5281/zenodo.24134452) y [0.6.1](https://doi.org/10.5281/zenodo.23460025). las huellas sha-256 de cada archivo están en las [versiones](https://github.com/franciscoaldun/silicio/releases).
 
 errores, ideas, lo que sea: abre un issue o escríbeme, leo todo.
 
